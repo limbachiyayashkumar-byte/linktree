@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI Influencer Workshop, Live on Zoom (₹29)</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@600;800&family=Plus+Jakarta+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+  /* EDIT ME: replace every [bracketed] value, the CTA link (#register) and the image placeholders */
+  :root{
+    --ink:#0f172a; --muted:#475569; --line:#e2e8f0;
+    --brand:linear-gradient(100deg,#e11d48,#db2777 50%,#9333ea);
+    --gold:linear-gradient(100deg,#b45309,#d97706);
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{font-family:"Plus Jakarta Sans",system-ui,sans-serif;color:var(--ink);background:#f8fafc;line-height:1.55;padding-bottom:110px}
+  .page{max-width:480px;margin:0 auto;background:#fff;min-height:100vh}
+  section{padding:36px 20px;background:radial-gradient(120% 80% at 50% 0%,rgba(225,29,72,.05),transparent 70%)}
+  .hero{background:radial-gradient(90% 45% at 8% 6%,rgba(99,102,241,.06),transparent 72%),radial-gradient(95% 50% at 92% 16%,rgba(225,29,72,.07),transparent 72%);text-align:center;padding-top:24px}
+  h1,h2,h3,.btn,.price{font-family:Outfit,system-ui,sans-serif}
+  h1{font-size:34px;font-weight:800;line-height:1.15;margin:16px 0 14px}
+  h2{font-size:26px;font-weight:800;line-height:1.2;text-align:center;margin:8px 0 10px}
+  .g{background:var(--brand);-webkit-background-clip:text;background-clip:text;color:transparent}
+  .gold{background:var(--gold);-webkit-background-clip:text;background-clip:text;color:transparent}
+  .pill{display:inline-block;padding:6px 14px;border-radius:999px;font-size:13px;font-weight:700;background:#fdf2f8;border:1px solid #fbcfe8;color:#be185d}
+  .kicker{display:block;text-align:center;font-size:12px;font-weight:800;letter-spacing:.08em;color:#db2777}
+  .sub{color:var(--muted);text-align:center;font-size:15px}
+  .meta{display:flex;flex-wrap:wrap;justify-content:center;gap:8px;margin:10px 0 16px;font-size:13px;font-weight:600}
+  .meta span{background:#f1f5f9;padding:4px 10px;border-radius:999px}
+  .live::before{content:"";display:inline-block;width:7px;height:7px;border-radius:50%;background:#e11d48;margin-right:6px;animation:blink 1s infinite}
+  @keyframes blink{50%{opacity:.2}}
+  .perks{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:20px 0}
+  .perk{border:1px solid var(--line);border-radius:14px;padding:12px 6px;font-size:12px;font-weight:700;text-align:center;background:#fff}
+  .perk b{display:block;font-size:22px}
+  .perk em{font-style:normal;color:#db2777}
+  .row{display:flex;justify-content:space-between;align-items:center;font-size:14px;font-weight:700;margin-bottom:8px}
+  .scroller{display:flex;gap:10px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:6px}
+  .scroller>*{scroll-snap-align:start;flex:0 0 62%}
+  .ph{aspect-ratio:3/4;border-radius:16px;background:linear-gradient(160deg,#fce7f3,#ede9fe);display:grid;place-items:center;color:#9d174d;font-size:13px;font-weight:700;border:1px dashed #f9a8d4;overflow:hidden}
+  .ph img{width:100%;height:100%;object-fit:cover}
+  .card{border:1px solid var(--line);border-radius:20px;padding:20px;background:#fff;box-shadow:0 10px 30px -15px rgba(219,39,119,.25)}
+  .grid4{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:16px 0}
+  .grid4 div{background:#f8fafc;border-radius:12px;padding:10px;text-align:center}
+  .grid4 small{display:block;font-size:11px;font-weight:800;color:var(--muted);letter-spacing:.06em}
+  .grid4 b{font-size:15px}
+  .price{text-align:center;margin:8px 0 14px}
+  .price s{color:#94a3b8;font-size:22px;margin-right:8px}
+  .price strong{font-size:44px;font-weight:800}
+  .price span{font-size:14px;color:var(--muted)}
+  .btn{display:block;text-align:center;text-decoration:none;color:#fff;background:var(--brand);border-radius:999px;padding:16px;font-size:17px;font-weight:800;box-shadow:0 12px 24px -10px rgba(219,39,119,.6);animation:pulse 2s infinite}
+  @keyframes pulse{50%{transform:scale(1.02)}}
+  .trust{text-align:center;font-size:12px;color:var(--muted);margin-top:10px}
+  .gallery{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:18px 0}
+  .earn{display:grid;gap:10px;margin-top:16px}
+  .earn div{display:flex;justify-content:space-between;align-items:center;border:1px solid var(--line);border-radius:14px;padding:12px 14px;font-size:13px}
+  .earn b{font-size:14px}.earn em{font-style:normal;font-weight:800;color:#059669}
+  .note{font-size:11px;color:#94a3b8;text-align:center;margin-top:10px}
+  .flow{display:flex;align-items:center;justify-content:center;gap:8px;margin:18px 0;font-size:13px;font-weight:700;text-align:center}
+  .flow span{background:#fdf2f8;border-radius:12px;padding:10px}
+  .tags{display:flex;gap:8px;justify-content:center;flex-wrap:wrap;margin:10px 0 18px}
+  .tags span{font-size:12px;font-weight:700;padding:5px 12px;border-radius:999px;border:1px solid var(--line)}
+  .prob{border-left:4px solid #e11d48;background:#fff1f2;border-radius:12px;padding:14px;margin:12px 0}
+  .prob h3{font-size:16px;margin-bottom:4px}.prob p{font-size:14px;color:var(--muted)}
+  .vs{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:16px 0}
+  .vs>div{border-radius:16px;padding:14px;font-size:13px}
+  .bad{background:#f8fafc;border:1px solid var(--line)}
+  .good{background:#ecfdf5;border:1px solid #a7f3d0}
+  .vs h3{font-size:15px;margin-bottom:2px}.vs p{color:var(--muted);margin-bottom:10px}
+  .vs dl dt{font-weight:800;margin-top:8px}.vs dl dd{color:var(--muted)}
+  .mentor .ph{aspect-ratio:1;max-width:220px;margin:16px auto;border-radius:50%}
+  .mentor p{font-size:15px;color:var(--muted);margin-bottom:12px}
+  .checks{list-style:none;margin:14px 0 20px}.checks li{padding:8px 0;border-bottom:1px dashed var(--line);font-size:14px}
+  details{border:1px solid var(--line);border-radius:14px;padding:14px 16px;margin:10px 0;background:#fff}
+  summary{font-weight:700;cursor:pointer;list-style:none;display:flex;justify-content:space-between}
+  summary::after{content:"+";font-size:20px;line-height:1}details[open] summary::after{content:"−"}
+  details p{margin-top:8px;font-size:14px;color:var(--muted)}
+  footer{padding:28px 20px;font-size:12px;color:var(--muted);background:#f8fafc}
+  footer p{margin-bottom:10px}footer a{color:inherit}
+  .sticky{position:fixed;left:0;right:0;bottom:0;background:rgba(255,255,255,.95);backdrop-filter:blur(8px);border-top:1px solid var(--line);padding:8px 16px 12px}
+  .sticky>div{max-width:448px;margin:0 auto}
+  .sticky p{text-align:center;font-size:12px;font-weight:700;margin-bottom:6px}
+  .sticky .btn{padding:13px;font-size:16px}
+  #lb{position:fixed;inset:0;background:rgba(0,0,0,.9);display:none;place-items:center;z-index:9}
+  #lb.on{display:grid}#lb img{max-width:92vw;max-height:88vh;border-radius:12px}
+</style>
+</head>
+<body>
+<main class="page">
+
+<!-- HERO -->
+<section class="hero">
+  <span class="pill">None Of These Girls Are Real. They're <b>100% AI Generated</b> 👇</span>
+  <h1>Create Your Own <span class="g">AI Influencer</span> &amp; Build A <span class="gold"><span style="white-space:nowrap">6-Figure</span> Monthly Subscription Business</span>, Using Just Your Mobile</h1>
+  <div class="meta"><span class="live">Live on Zoom</span><span>📅 [21st Dec (Mon)], [7 PM]</span><span>🗣️ [Hindi]</span></div>
+  <p class="sub">No More Blocked Generations. No More Face Changing Every 2nd Photo. Learn The Exact <b>Free Tool &amp; System</b> We Used To Create Every Image On This Page.</p>
+  <div class="perks">
+    <div class="perk"><b>⚡</b>100% Free<br><em>No Paid Tools</em></div>
+    <div class="perk"><b>📱</b>No High End PC<br><em>Only 1 Mobile</em></div>
+    <div class="perk"><b>⏱️</b>Work Only<br><em>1 Hr / Day</em></div>
+  </div>
+  <div class="row"><span>Images you'll learn to create</span><span style="color:#94a3b8">Swipe →</span></div>
+  <div class="scroller" id="heroImgs"></div>
+  <p class="note">AI generated · Real skin · Real backgrounds · No plastic look</p>
+  <p class="sub" style="margin-top:18px">🔥 <b>Scroll Down To See Images You Can Create &amp; Pages Making 6-Figures</b></p>
+</section>
+
+<!-- OFFER CARD -->
+<section>
+  <div class="card">
+    <span class="kicker">⚡ EARLY MOVER ADVANTAGE</span>
+    <p class="sub" style="margin-top:6px">Nobody knows how to do this yet. Grab ₹29 access before price increases!</p>
+    <div class="grid4">
+      <div><small>DATE</small><b>[21st Dec (Mon)]</b></div>
+      <div><small>TIME</small><b>[7:00 PM IST]</b></div>
+      <div><small>PLATFORM</small><b>Zoom Live</b></div>
+      <div><small>LANGUAGE</small><b>[Hindi]</b></div>
+    </div>
+    <div class="price"><s>₹499</s><strong class="g">₹29</strong> <span>Only</span></div>
+    <a class="btn" href="#register">Register For Live Workshop 👉</a>
+    <p class="trust">UPI · PhonePe · GPay · Paytm · Cards · NetBanking<br>Instant confirmation &amp; Zoom link delivery</p>
+  </div>
+</section>
+
+<!-- GALLERY -->
+<section>
+  <span class="kicker">🖼️ 100% AI GENERATED</span>
+  <h2>These Are The Images You'll Be Able To Generate After The Workshop</h2>
+  <p class="sub">Take a look yourself, 100% realistic images, with no plastic skin and no visible traces of AI.</p>
+  <div class="gallery" id="galleryImgs"></div>
+  <p class="note" style="margin-bottom:14px">👆 Tap any image to view full screen</p>
+  <p class="sub" style="margin-bottom:12px"><b>Want to create images like these? 👇</b></p>
+  <a class="btn" href="#register">Join Live Workshop For ₹29 👉</a>
+  <p class="trust">UPI · Cards · NetBanking · Instant confirmation &amp; webinar link delivery</p>
+</section>
+
+<!-- PROOF -->
+<section>
+  <span class="kicker">✅ REAL INSTAGRAM PAGES</span>
+  <h2>[100+] Indian Instagram Pages Monetized</h2>
+  <p class="sub">Subscription pages and their estimated monthly income</p>
+  <!-- Put only pages you can verify here; these rows are samples -->
+  <div class="earn">
+    <div><span><b>[@page_one]</b><br>[1,000] subscribers × ₹[390]</span><em>≈ ₹[3,90,000] / mo</em></div>
+    <div><span><b>[@page_two]</b><br>[180] subscribers × ₹[290]</span><em>≈ ₹[52,200] / mo</em></div>
+    <div><span><b>[@page_three]</b><br>[80] subscribers × ₹[390]</span><em>≈ ₹[31,200] / mo</em></div>
+    <div><span><b>[@page_four]</b><br>[60] subscribers × ₹[290]</span><em>≈ ₹[17,400] / mo</em></div>
+  </div>
+  <p class="note">Estimated income = visible subscribers × monthly subscription price. Actual earnings may vary.</p>
+  <h2 style="margin-top:28px;font-size:22px">How Creators Earn Like This</h2>
+  <div class="flow"><span>Create<br>AI Influencer</span>→<span>Upload<br>On Instagram</span>→<span>Earn From<br>Subscriptions</span></div>
+  <p class="sub">Exact process revealed in the live workshop, plus 5 more income streams 👇</p>
+  <div class="tags"><span>TeraBox</span><span>Telegram</span><span>Facebook</span><span>+ More</span></div>
+  <a class="btn" href="#register">Register For Live Workshop 👉</a>
+</section>
+
+<!-- PROBLEMS -->
+<section>
+  <h2>Trying To Create Viral AI Influencer Content But Keep Hitting These Problems?</h2>
+  <div class="prob"><h3>Regular AI Tools Block Realistic Generations</h3><p>You know the content you want, but mainstream tools keep restricting your prompts and results.</p></div>
+  <div class="prob"><h3>Her Face Changes With Every Generation</h3><p>One image looks perfect, the next looks like a different person, so a consistent influencer is nearly impossible.</p></div>
+  <div class="prob"><h3>Your Images Still Look "AI-Generated"</h3><p>Plastic skin, unnatural faces and weird details make the content look instantly artificial.</p></div>
+  <div class="prob"><h3>Paid Tools Are Too Expensive To Keep Using</h3><p>Multiple subscriptions add up fast, especially when you're just starting out.</p></div>
+  <div class="card" style="margin-top:18px;text-align:center">
+    <h3 style="font-size:19px;margin-bottom:8px">The Problem Isn't Your Idea. It's The <span class="g">Tools &amp; Prompts</span> You're Using.</h3>
+    <p class="sub" style="margin-bottom:16px">With the right tool + ready-made prompts + the right process, you can create consistent, ultra-realistic AI influencer images from your mobile, without expensive subscriptions.</p>
+    <a class="btn" href="#register">Join The Live Workshop 👉</a>
+  </div>
+</section>
+
+<!-- COMPARISON -->
+<section>
+  <span class="kicker">⚡ THE DIFFERENCE</span>
+  <h2>Generic Prompts vs Proven Master Prompts</h2>
+  <div class="vs">
+    <div class="bad">
+      <div class="ph" style="aspect-ratio:1;margin-bottom:10px;background:#f1f5f9;color:#64748b;border-color:#cbd5e1;padding:8px;text-align:center">❌ "This generation may violate our policies."</div>
+      <h3>Generic Prompt</h3><p>Regular AI + copied prompt</p>
+      <dl><dt>Realism</dt><dd>Doll face / blocked</dd><dt>Face Consistency</dt><dd>Changes every time</dd><dt>Speed</dt><dd>Weeks with no result</dd><dt>Variety</dt><dd>Same pose, fans cancel</dd></dl>
+    </div>
+    <div class="good">
+      <div class="ph" style="aspect-ratio:1;margin-bottom:10px" id="vsImg"></div>
+      <h3>Proven Prompts Pack</h3><p>Free AI tool + proven prompts</p>
+      <dl><dt>Realism 95%</dt><dd>Real skin, pores</dd><dt>Face Consistency 98%</dt><dd>Same face every time</dd><dt>Speed 100%</dt><dd>Ready in 60 seconds</dd><dt>Variety 100%</dt><dd>Unlimited scenes &amp; poses</dd></dl>
+    </div>
+  </div>
+  <p class="sub" style="margin-bottom:16px">In the live workshop you get the same proven prompts + the tool, so your generations stop failing and start looking this real.</p>
+  <a class="btn" href="#register">Get The Prompts &amp; Join Workshop 👉</a>
+</section>
+
+<!-- MENTOR -->
+<section class="mentor" style="text-align:center">
+  <span class="kicker">👨‍🏫 MEET YOUR MENTOR</span>
+  <div class="ph">[Your photo]</div>
+  <h2 style="margin-bottom:4px">[Your Name]</h2>
+  <p style="font-weight:700;color:#db2777">[Your one-line title]</p>
+  <div style="text-align:left">
+    <p>[A short, honest intro in your own voice: who you are, how long you've been doing this, and why you're teaching it.]</p>
+    <p>[What you'll show in the workshop and what makes your method different.]</p>
+  </div>
+  <h3 style="font-size:20px;margin-top:20px">Your Only Job: Join The Workshop.</h3>
+  <p>Everything else, we hand you ready-made 👇</p>
+  <ul class="checks" style="text-align:left">
+    <li>✅ <b>Ready-made prompts</b>, your AI influencer's character is generated for you, just copy-paste</li>
+    <li>✅ <b>Full setup done with you</b>, her look, her name, her page, step by step in class</li>
+    <li>✅ <b>Unlimited images from day one</b>, everything in your control</li>
+    <li>✅ <b>Monetization mapped out</b>, 5+ income methods explained</li>
+    <li>✅ <b>Pay just ₹29</b>, we take care of the rest</li>
+  </ul>
+  <a class="btn" href="#register">Register For Live Workshop 👉</a>
+</section>
+
+<!-- FAQ -->
+<section>
+  <h2>Simple Questions ❓</h2>
+  <details><summary>What is the date of the workshop?</summary><p>[21st Dec (Mon)] at [7 PM IST], live on Zoom.</p></details>
+  <details><summary>How do I register for the workshop?</summary><p>Tap any "Register" button, pay ₹29 and you'll get the Zoom link instantly on WhatsApp &amp; email.</p></details>
+  <details><summary>Only have a mobile phone?</summary><p>That's enough. Everything is done on mobile.</p></details>
+  <details><summary>Do I need paid AI tools?</summary><p>No. The tool shown in the workshop is free.</p></details>
+  <details><summary>I'm a complete beginner, can I still do this?</summary><p>Yes. Everything is shown step by step from zero.</p></details>
+  <details><summary>Will my face be revealed anywhere?</summary><p>No. The influencer is AI-generated, your identity stays private.</p></details>
+  <details><summary>Is this a scam?</summary><p>[Your answer: who you are, where people can verify you, and what they get for ₹29.]</p></details>
+  <details><summary>Will I get the recording?</summary><p>[Yes / No, attend live.]</p></details>
+</section>
+
+<footer>
+  <p><b>⚠️ Disclaimer &amp; Non-Refundable Policy</b></p>
+  <p>This workshop is for educational purposes only. Results mentioned are not typical and may vary depending on individual effort, skills and market conditions. We do not guarantee any specific income. This site is not affiliated with or endorsed by Instagram / Meta Platforms Inc.</p>
+  <p>🚫 The ₹29 registration fee is non-refundable once payment is made. By completing payment you agree to this policy.</p>
+  <p><a href="#">Privacy Policy</a> | <a href="#">Terms &amp; Conditions</a></p>
+  <p>© 2026 [Your Name]. All Rights Reserved.</p>
+</footer>
+</main>
+
+<div class="sticky"><div>
+  <p>⚡ Early Mover Advantage: ₹29 Only (Nobody Knows This Yet)</p>
+  <a class="btn" href="#register">Register For Live Workshop at ₹29 👉</a>
+</div></div>
+
+<div id="lb" onclick="this.classList.remove('on')"><img alt=""></div>
+<script>
+  // Drop your images in images/: hero-1..17.webp, gallery-1..14.webp, compare.webp (4:5 crop).
+  // A missing file shows a placeholder box instead.
+  const list = (name, n) => Array.from({length: n}, (_, i) => `${name}-${i + 1}`);
+  const tile = f => `<div class="ph"><img loading="lazy" src="images/${f}.webp" alt="AI generated influencer" onerror="this.replaceWith('[${f}]')"></div>`;
+  heroImgs.innerHTML = list('hero', 17).map(tile).join('');
+  galleryImgs.innerHTML = list('gallery', 14).map(tile).join('');
+  vsImg.innerHTML = `<img src="images/compare.webp" alt="AI generated influencer" onerror="this.replaceWith('[compare]')">`;
+
+  // Tap-to-fullscreen for any real <img> you drop into a .ph box
+  document.addEventListener('click', e => {
+    const img = e.target.closest('.ph img');
+    if (!img) return;
+    lb.querySelector('img').src = img.src;
+    lb.classList.add('on');
+  });
+</script>
+</body>
+</html>
